@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "name": "The WFH Munching Box",
+        "description": "Perfect for IT professionals. Includes Roasted Makhana, RedBull (2), Imported Cookies, and Cup Noodles.",
+        "price": 599,
+        "category": "work-from-home",
+        "image": "/images/wfh-box.jpg",
+        "isLocal": true,
+        "badge": "Best Seller"
+    },
+    {
+        "id": 2,
+        "name": "School Tiffin Weekly Saver",
+        "description": "5-Day Short Break Solution. 5 Juices, 5 Cakes, and 5 Wafer packets. Mom's favorite.",
+        "price": 450,
+        "category": "kids",
+        "image": "/images/tiffin-box.jpg",
+        "isLocal": true,
+        "badge": "Mom's Choice"
+    },
+    {
+        "id": 3,
+        "name": "Midnight Cravings Kit",
+        "description": "For the late-night hunger. Spicy Korean Noodles (2), Coke (2), and Big Chips.",
+        "price": 499,
+        "category": "cravings",
+        "image": "/images/midnight-kit.jpg",
+        "isLocal": true,
+        "badge": "Spicy"
+    },
+    {
+        "id": 4,
+        "name": "Imported Korean Noodles (Pack of 5)",
+        "description": "Samyang 2x Spicy. Bulk pack for spice lovers.",
+        "price": 650,
+        "category": "pantry",
+        "image": "/images/noodles.jpg",
+        "isLocal": false,
+        "badge": "Imported"
+    }
+]
